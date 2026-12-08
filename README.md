@@ -1,6 +1,6 @@
 # 🚀 Fikstory. — Personal Developer Portfolio
 
-Website portofolio interaktif yang dibangun menggunakan **Next.js (App Router)**, **React**, **TypeScript**, **Tailwind CSS**, dan **Framer Motion**. Proyek ini dirancang untuk menampilkan profil pengembang web *full-stack*, daftar keahlian teknis, layanan infrastruktur server, serta etalase proyek dalam tampilan antarmuka modern yang responsif[cite: 12].
+Website portofolio interaktif yang dibangun menggunakan **Next.js (App Router)**, **React**, **TypeScript**, **Tailwind CSS**, dan **Framer Motion**. Proyek ini dirancang untuk menampilkan profil pengembang web *full-stack*, daftar keahlian teknis, layanan infrastruktur server, serta etalase proyek dalam tampilan antarmuka modern yang responsif.
 
 ![Preview Portofolio](public/images/project1/img1.png)
 
@@ -67,10 +67,10 @@ Platform SaaS penyedia layanan *web hosting* otomatis dengan integrasi *File Man
 
 ## ✨ Fitur Unggulan
 
-- **Animasi Halus & Interaktif:** Menggunakan **Framer Motion** untuk transisi elemen saat di-scroll (`whileInView`) serta perpindahan *slide* dan *tab* pada *mockup* layar proyek[cite: 12].
-- **Browser Mockup dengan Multi-Tab Preview:** Setiap proyek dilengkapi navigasi *tab* langsung di dalam *frame* browser sehingga pengunjung dapat melihat berbagai halaman aplikasi tanpa meninggalkan halaman utama[cite: 12].
-- **Arsitektur Komponen Modular:** Dibangun menggunakan komponen terpisah berbasis **TypeScript** dan **shadcn/ui** sehingga mudah dikelola maupun dikembangkan lebih lanjut[cite: 12].
-- **Desain Responsif:** Tata letak adaptif menggunakan **Tailwind CSS v4** yang optimal diakses melalui desktop, tablet, maupun perangkat seluler[cite: 12].
+- **Animasi Halus & Interaktif:** Menggunakan **Framer Motion** untuk transisi elemen saat di-scroll (`whileInView`) serta perpindahan *slide* dan *tab* pada *mockup* layar proyek.
+- **Browser Mockup dengan Multi-Tab Preview:** Setiap proyek dilengkapi navigasi *tab* langsung di dalam *frame* browser sehingga pengunjung dapat melihat berbagai halaman aplikasi tanpa meninggalkan halaman utama.
+- **Arsitektur Komponen Modular:** Dibangun menggunakan komponen terpisah berbasis **TypeScript** dan **shadcn/ui** sehingga mudah dikelola maupun dikembangkan lebih lanjut.
+- **Desain Responsif:** Tata letak adaptif menggunakan **Tailwind CSS v4** yang optimal diakses melalui desktop, tablet, maupun perangkat seluler.
 
 ---
 
