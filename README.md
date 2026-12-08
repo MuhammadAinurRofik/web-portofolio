@@ -2,7 +2,8 @@
 
 Website portofolio interaktif yang dibangun menggunakan **Next.js (App Router)**, **React**, **TypeScript**, **Tailwind CSS**, dan **Framer Motion**. Proyek ini dirancang untuk menampilkan profil pengembang web *full-stack*, daftar keahlian teknis, layanan infrastruktur server, serta etalase proyek dalam tampilan antarmuka modern yang responsif.
 
-![Preview Portofolio](public/images/project1/img1.png)
+![Preview Portofolio](public/images/image2.png)
+![Preview Portofolio](public/images/image1.png)
 
 ---
 
